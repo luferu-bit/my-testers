@@ -570,7 +570,7 @@ jobs:
       - name: Tools (Playwright with WebKit and Chromium, Claude Code)
         run: |
           python3 -m pip install -q playwright==1.58.0 pillow
-          python3 -m playwright install --with-deps webkit chromium > /dev/null
+          python3 -m playwright install --with-deps webkit chromium firefox > /dev/null
           npm install -g --silent @anthropic-ai/claude-code
       - name: Codex CLI (model codex:<model>)
         if: startsWith(inputs.model, 'codex')

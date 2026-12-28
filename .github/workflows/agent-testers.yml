@@ -620,6 +620,7 @@ jobs:
           PERSONA: ${{ matrix.persona }}
           DEVICE: ${{ matrix.device }}
           WEB_DEVICE: ${{ matrix.emulate }}
+          TEXT_ZOOM: ${{ matrix.text_zoom }}
           THEME: ${{ matrix.theme }}
           INCREASE_CONTRAST: ${{ matrix.increase_contrast }}
           REDUCE_MOTION: ${{ matrix.reduce_motion }}

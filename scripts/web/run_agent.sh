@@ -26,6 +26,7 @@ if ! kill -0 "$BROWSER" 2>/dev/null || ! python3 scripts/web/browser.py ping >/d
 fi
 A11Y=""
 [ "${REDUCE_MOTION:-false}" = true ] && A11Y="$A11Y, reduce motion on"
+[ -n "${TEXT_ZOOM:-}" ] && [ "${TEXT_ZOOM}" != 100 ] && A11Y="$A11Y, browser text size ${TEXT_ZOOM} %"
 [ "${INCREASE_CONTRAST:-false}" = true ] && A11Y="$A11Y, increased contrast on"
 if [ -n "${COLOR_FILTER:-}" ]; then
   export COLOR_FILTER

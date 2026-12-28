@@ -51,6 +51,8 @@ Web (the site in the phone's browser)
 - "Merken" / "Gemerkt" (saving dates on this phone only) is allowed and may be undone.
 - Never switch on push notifications or reminders; if the browser asks, refuse.
 - Do not tap "Weg zeigen" (it opens an outside map service).
+- Do not open e-mail or phone links ("mailto:", "tel:", "Barriere melden"); reading them is fine.
+- Do not subscribe to a calendar ("Kalender abonnieren", "webcal:").
 - A blocked step because of these limits is not a finding.
 
 ## What to check
@@ -58,13 +60,18 @@ The site is GemeindeRadar, a German events calendar for church communities aroun
 Kamp-Lintfort, Moers and Neukirchen-Vluyn. Visitors need no account. Main parts: start page,
 "Gottesdienste", "Termine" (list, calendar, map), "Gemerkt", "Mehr" (settings, legal pages,
 "Barrierefreiheit").
-1. First visit: the welcome / onboarding until the start page. "Nicht jetzt" must work too.
+1. First visit: the welcome / onboarding until the start page ("Überspringen" or the three questions).
+   On a phone the bottom navigation is hidden during the welcome on purpose: report only if you feel stuck.
+   On small or zoomed screens the buttons stand below the text: check that nothing covers the text.
 2. Your persona's goal (personas.json, `goal`) comes first. Spend most of your budget on it
    and play the persona's patience and skills honestly: if they would give up, say where.
 3. On the way, look at:
    - layout on THIS device: cut text, overlaps, buttons that wrap into two lines, content
      hidden behind the bottom navigation or a fixed button bar;
-   - whether the bottom navigation shows where you are (also on an event page);
+   - whether the navigation shows where you are (bottom bar on phones, top bar on tablets and computers,
+     also on an event page);
+   - the bell at the top ("Mitteilungen") on phones AND computers;
+   - with larger browser text (see your device): cut text, overlapping or unreachable buttons;
    - dark mode and increased contrast, if your device has them: unreadable text or icons;
    - empty states and errors: do they say what to do next?
 4. Language: anything unclear, too technical or not German for a German reader. Quote it.

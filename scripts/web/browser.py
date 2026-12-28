@@ -136,6 +136,14 @@ class Browser:
             )
         self.browser = getattr(pw, self.engine).launch(headless=True)
         self.context = self.browser.new_context(**opts)
+        zoom = int(env.get("TEXT_ZOOM") or 100)
+        if zoom != 100:  # the browser's text size setting: a larger root font size, as browsers do it
+            self.context.add_init_script(
+                "(() => { const add = () => { const s = document.createElement('style');"
+                f" s.textContent = 'html {{ font-size: {zoom}% !important; }}';"
+                " (document.head || document.documentElement).appendChild(s); };"
+                " if (document.documentElement) add(); else document.addEventListener('DOMContentLoaded', add); })();"
+            )
         if self.hosts:
             blocked = lambda url: host_blocked(url, self.hosts)  # noqa: E731
             self.context.route(blocked, self._block)

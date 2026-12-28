@@ -517,5 +517,240 @@
       "theme": "dark",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "gerda",
+    "platform": "web",
+    "profile": "Rentnerin, 82, hat ihr erstes Smartphone seit drei Monaten, kaum Erfahrung mit Apps und Websites, große Schrift eingestellt, liest langsam und hat Angst, etwas kaputt zu machen.",
+    "goal": "Beim ersten Aufruf die Einführung verstehen und dann herausfinden, wann am nächsten Sonntag Gottesdienst in Kamp-Lintfort ist.",
+    "locale": "de-DE",
+    "geo": [
+      51.504,
+      6.542
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit), Textgröße 150 %",
+      "emulate": "iPhone SE",
+      "theme": "light",
+      "text_zoom": 150
+    }
+  },
+  {
+    "id": "heinz",
+    "platform": "web",
+    "profile": "Rentner, 74, grauer Star, sieht unscharf, hat Schrift auf 200 % und erhöhten Kontrast, altes Android-Handy.",
+    "goal": "Den nächsten Seniorennachmittag finden und Uhrzeit und Ort sicher ablesen können.",
+    "locale": "de-DE",
+    "geo": [
+      51.451,
+      6.626
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome (Chromium), Text 200 %",
+      "emulate": "Galaxy S9+",
+      "theme": "light",
+      "increase_contrast": true,
+      "text_zoom": 200
+    }
+  },
+  {
+    "id": "renate",
+    "platform": "web",
+    "profile": "Rentnerin, 69, Makula-Degeneration, liest nur sehr große Schrift, abends im Dunkelmodus.",
+    "goal": "Auf der Seite „Barrierefreiheit“ lesen, was die App kann, und bei einem Termin herausfinden, ob der Ort stufenlos erreichbar ist.",
+    "locale": "de-DE",
+    "geo": [
+      51.446,
+      6.549
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit), Text 200 %, dunkel",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "dark",
+      "text_zoom": 200
+    }
+  },
+  {
+    "id": "klaus",
+    "platform": "web",
+    "profile": "Frührentner, 66, Rot-Grün-Sehschwäche, unterscheidet Farben schlecht.",
+    "goal": "Herausfinden, welche Termine in den nächsten zwei Wochen abgesagt oder verschoben sind, ohne sich auf Farben zu verlassen.",
+    "locale": "de-DE",
+    "geo": [
+      51.504,
+      6.542
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium), Rot-Grün-Schwäche",
+      "emulate": "Pixel 7",
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "brigitte",
+    "platform": "web",
+    "profile": "Rentnerin, 71, bekommt Schwindel von bewegten Seiten, hat „Bewegung reduzieren“ an, nutzt ein kleines Tablet mit etwas größerer Schrift.",
+    "goal": "Im Kalender den kommenden Monat ansehen, dann die Karte öffnen und prüfen, dass sich nichts von selbst bewegt.",
+    "locale": "de-DE",
+    "geo": [
+      51.451,
+      6.626
+    ],
+    "device": {
+      "name": "iPad Mini, Safari (WebKit), Text 130 %",
+      "emulate": "iPad Mini",
+      "theme": "light",
+      "reduce_motion": true,
+      "text_zoom": 130
+    }
+  },
+  {
+    "id": "werner",
+    "platform": "web",
+    "profile": "Hausmeister, 58, leichtes Zittern der Hände, trifft kleine Knöpfe schlecht, kleines älteres Android-Handy.",
+    "goal": "Mit den Filtern „Für wen“ und „Wann“ ein Angebot für Senioren finden und es merken; dabei auf zu kleine oder zu dicht stehende Knöpfe achten.",
+    "locale": "de-DE",
+    "geo": [
+      51.504,
+      6.542
+    ],
+    "device": {
+      "name": "Moto G4, Chrome (Chromium)",
+      "emulate": "Moto G4",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sabine",
+    "platform": "web",
+    "profile": "Büroangestellte, 45, schaut am Arbeitsplatz am Computer (Chrome, großer Bildschirm).",
+    "goal": "Am Computer herausfinden, ob es neue Mitteilungen gibt (Glocke oben), dann die Seite „Datenschutz“ und „So arbeitet diese App“ lesen und notieren, was unklar ist.",
+    "locale": "de-DE",
+    "geo": [
+      51.451,
+      6.626
+    ],
+    "device": {
+      "name": "Desktop Chrome",
+      "emulate": "Desktop Chrome",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "dieter",
+    "platform": "web",
+    "profile": "Rentner, 79, nutzt einen alten Laptop mit Firefox, hat die Schrift im Browser auf 150 % gestellt, wenig Computererfahrung.",
+    "goal": "Am Computer alle Termine dieser Woche in Neukirchen-Vluyn finden und einen davon genau ansehen.",
+    "locale": "de-DE",
+    "geo": [
+      51.446,
+      6.549
+    ],
+    "device": {
+      "name": "Desktop Firefox, Text 150 %",
+      "emulate": "Desktop Firefox",
+      "theme": "light",
+      "text_zoom": 150
+    }
+  },
+  {
+    "id": "aylin",
+    "platform": "web",
+    "profile": "Mutter, 29, Deutsch als Zweitsprache (versteht Alltagsdeutsch, keine Fachwörter), Dunkelmodus.",
+    "goal": "Ein Angebot für Mütter mit Baby finden und auf der Seite einer Einrichtung (z. B. Familienzentrum) Kontakt und Öffnungszeiten finden. Unklare Wörter notieren.",
+    "locale": "de-DE",
+    "geo": [
+      51.504,
+      6.542
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium), dunkel",
+      "emulate": "Galaxy S24",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "frieda",
+    "platform": "web",
+    "profile": "Rentnerin, 84, benutzt das abgelegte Handy ihrer Enkelin, ist unsicher, liest jede Zeile genau.",
+    "goal": "Die Einführung mit den drei Fragen vollständig durchlaufen und danach verstehen und erklären, was „Für dich“ auf der Startseite zeigt.",
+    "locale": "de-DE",
+    "geo": [
+      51.446,
+      6.549
+    ],
+    "device": {
+      "name": "iPhone 12 Mini, Safari (WebKit)",
+      "emulate": "iPhone 12 Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "horst",
+    "platform": "web",
+    "profile": "Rentner, 77, stark sehbehindert, braucht dunklen Hintergrund, erhöhten Kontrast und sehr große Schrift.",
+    "goal": "Die Startseite bis ganz unten lesen und sagen, ob alles lesbar ist und nichts abgeschnitten wird; dann „Mehr“ öffnen und die Einstellungen zur Darstellung finden.",
+    "locale": "de-DE",
+    "geo": [
+      51.504,
+      6.542
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium), Text 200 %, dunkel, Kontrast",
+      "emulate": "Pixel 5",
+      "theme": "dark",
+      "increase_contrast": true,
+      "text_zoom": 200
+    }
+  },
+  {
+    "id": "lukas",
+    "platform": "web",
+    "profile": "Sozialarbeiter, 38, sitzt im Rollstuhl.",
+    "goal": "Über die Karte und die Termine herausfinden, welche Orte in Moers stufenlos erreichbar sind, und bei einem Termin prüfen, ob das angegeben ist.",
+    "locale": "de-DE",
+    "geo": [
+      51.451,
+      6.626
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ingrid",
+    "platform": "web",
+    "profile": "Rentnerin, 67, Ehrenamt in der Bücherei, nutzt ein großes Android-Tablet.",
+    "goal": "Die Seite der Einrichtungen öffnen, eine Einrichtung (z. B. Bücherei) finden und deren Termine und Kontakt ansehen.",
+    "locale": "de-DE",
+    "geo": [
+      51.446,
+      6.549
+    ],
+    "device": {
+      "name": "Galaxy Tab S4, Chrome (Chromium)",
+      "emulate": "Galaxy Tab S4",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "rolf",
+    "platform": "web",
+    "profile": "Rentner, 76, Mac mit Safari, Schrift auf 200 % vergrößert, ist kritisch und prüft genau.",
+    "goal": "Herausfinden, wie er eine Barriere in der App melden kann, und ob die Seite „Barrierefreiheit“ ehrlich sagt, was noch nicht geprüft ist.",
+    "locale": "de-DE",
+    "geo": [
+      51.451,
+      6.626
+    ],
+    "device": {
+      "name": "Desktop Safari, Text 200 %",
+      "emulate": "Desktop Safari",
+      "theme": "light",
+      "text_zoom": 200
+    }
   }
 ]
